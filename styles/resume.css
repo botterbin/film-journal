@@ -1,0 +1,33 @@
+/* Résumé page: stack content under the title, plus experience timeline */
+.resume { grid-template-columns: 1fr; gap: 2rem; }
+
+.timeline { margin-top: 1rem; }
+.job { position: relative; padding: 0 0 1.75rem 2.25rem; }
+.job:last-child { padding-bottom: 0; }
+
+.job h4 { margin: 0 0 .3rem; font-size: 1.1rem; line-height: 1.6; color: var(--ink); }
+
+/* Dot, vertically centered on the title line (line-height 1.6 × 1.1rem ≈ .88rem to center) */
+.job::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: .43rem;
+  width: .9rem;
+  height: .9rem;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px var(--paper);
+  z-index: 1;
+}
+
+/* Connector from this dot's center to the next dot's center */
+.job:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: calc(.45rem - 1px);
+  top: .88rem;
+  bottom: -.88rem;
+  width: 2px;
+  background: var(--line);
+}
