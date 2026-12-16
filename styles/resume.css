@@ -32,15 +32,30 @@
   background: var(--line);
 }
 
-/* Mesa header */
+/* Mesa header: compact banner, title left and art filling the space on the right */
 .resume-header {
   position: relative;
   overflow: hidden;
-  min-height: 300px;
+  display: flex;
+  align-items: center;
+  min-height: 160px;
   background: #193436;
   border: 1px solid var(--line);
   border-radius: 12px;
 }
-.resume-header-art { position: absolute; inset: 0; width: 100%; height: 100%; }
-.resume-header-text { position: relative; z-index: 1; padding: 2rem clamp(1.25rem, 4vw, 2.5rem); }
-.resume-header-text h1 { margin: .5rem 0 0; }
+.resume-header-art {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  height: 100%;
+  width: auto;
+  max-width: 60%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 35%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 35%);
+}
+.resume-header-text { position: relative; z-index: 1; padding: 1.5rem clamp(1.25rem, 4vw, 2.5rem); }
+.resume-header-text h1 { margin: .4rem 0 0; font-size: clamp(2.6rem, 6vw, 4rem); }
+
+@media (max-width: 520px) {
+  .resume-header-art { opacity: .6; }
+}
