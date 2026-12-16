@@ -33,3 +33,7 @@ a, .eyebrow, .gallery span { color: var(--accent); }
 .hero-art div { background: #344e50; border-color: #829d98; }
 .hero-art div:nth-child(2) { background: #90b5a0; }
 .hero-art div:nth-child(3) { background: #efd094; }
+.portfolio-welcome { min-height:calc(100svh - 10rem); display:grid; place-items:center; padding:3rem 1.5rem; text-align:center; }
+.portfolio-welcome h1 { margin-inline:auto; }
+.portfolio-welcome .intro { max-width:58ch; margin-inline:auto; }
+footer.page-end { display:block; max-width:none; margin:0; padding:1.5rem; text-align:center; border-top:1px solid var(--line); font:1rem/1.5 system-ui,sans-serif; }
