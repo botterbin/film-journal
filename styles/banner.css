@@ -1,0 +1,33 @@
+/* Compact page banner: title on the left, geometric art filling the space on the right */
+.page-banner {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: 160px;
+  margin-bottom: 1.75rem;
+  background: #193436;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.page-banner-art {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  height: 100%;
+  width: auto;
+  max-width: 60%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 35%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 35%);
+}
+.page-banner-text { position: relative; z-index: 1; padding: 1.5rem clamp(1.25rem, 4vw, 2.5rem); }
+.page-banner-text .eyebrow { margin: 0; }
+.page-banner-text h1 { margin: .4rem 0 0; font-size: clamp(2.1rem, 5vw, 3.25rem); line-height: 1.08; }
+.page-banner-text h1.single-line { font-size: clamp(2.6rem, 6vw, 4rem); }
+
+/* Film journal: tighter top spacing now that the banner leads the page */
+.introduction { padding-top: 2.5rem; padding-bottom: 3rem; }
+
+@media (max-width: 520px) {
+  .page-banner-art { opacity: .6; }
+}
