@@ -31,3 +31,16 @@
   width: 2px;
   background: var(--line);
 }
+
+/* Mesa header */
+.resume-header {
+  position: relative;
+  overflow: hidden;
+  min-height: 300px;
+  background: #193436;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.resume-header-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+.resume-header-text { position: relative; z-index: 1; padding: 2rem clamp(1.25rem, 4vw, 2.5rem); }
+.resume-header-text h1 { margin: .5rem 0 0; }
